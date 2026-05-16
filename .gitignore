@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build artifacts
+.ruff_cache/
+.mypy_cache/
+logs/
+
+# Environment files
+.env
+**/.env
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project-specific — planning artifacts
+.sisyphus/
+
+# Python wheel
+*.whl
+
+# Backend generated
+backend/__pycache__/
+backend/**/__pycache__/
